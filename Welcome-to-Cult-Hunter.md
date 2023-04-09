@@ -1,6 +1,6 @@
 # What is this?
 
-This page is mainly for coding/technical stuff.
+This page is mainly for the coding/technical stuff of Cult Hunter.
 We might work on a real wiki on fandom.com.
 
 # A little bit about me
