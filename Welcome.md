@@ -1,4 +1,4 @@
-# Welcome to Cult Hunter Wiki.
+# Cult Hunter Dev Wiki.
 
 This page is mainly for coding/technical stuff.
 
