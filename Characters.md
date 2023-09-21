@@ -8,7 +8,7 @@ I try to keep a balance number of male and female.
 | Kimberly 	| female 	| 2nd protag, specialized in making magical bullets. She's a dual-wielding gunslinger, can sees through objects and shoot hiding enemies.                                        	|
 | Jigen    	| male   	| 3rd protag, weapon collector, cool glasses dude who use katana, his slashes create waves and can recharge his waves by putting his sword back inside his katana sheath, he can also teleport to his thrown weapons     	|
 
-### Skyline Club (friendly)
+## Skyline Club (friendly)
 The Skyline racing club provides assassins with custom cars and gadgets. They hate the cult because one of their important member got seriously hurt by them. They are on the move constantly to both sabotage the cult and hide from them.
 
 | name    | gender | description                                                                  |
