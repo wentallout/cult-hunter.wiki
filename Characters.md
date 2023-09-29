@@ -22,11 +22,10 @@ It's simple, you give them money, they kill for you, they don't pick sides. Zeni
 
 | name           	| gender 	| description                                                                                                                                                             	|
 |----------------	|--------	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
-| Eli (Lawmaker)   	| male   	| badass leader, use a cane-sword, makes all the rules for the assassins to follow, weakest but extremely intelligent, even the cults are afraid of him.                         	        |
+| Eli (Lawmaker)   	| male   	| hotel manager, use a cane-sword, he makes all the rules for the assassins to follow, weak but extremely intelligent.                         	        |
 | Raven (Accountant) 	| female 	| sniper, cold and ruthless, love cats.                                                                                                                  	|
 | Ava (Spy)            	| female 	| a spy sent by Lawmaker to investigate the cult. She joined the cult and made her way up the ladder, secretly loves Nameless and give him hints to help him. 	|
 | Naka (Doctor)         | male          | He will do his best to save your life as long as you're a member of the hotel.                                                                                                |
-| Will (Hotel Manager)  | female        | a retired hitmen, she's very polite to everyone but don't mess around in her hotel, rules are there for a reason.                                        |
 
 ## Shadow Dancer Clan (neutral)
 
