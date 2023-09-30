@@ -8,24 +8,24 @@ A character's fighting style needs to fit their **personality**
 
 ### Nameless
 
-- Personality: Nameless is a revenge type character
-- Attack: his attacks are brutal, his tactics are ruthless, he uses all sorts of weapons and dirty tricks.
-- Defense: He's reckless and hard to kill so we can give him a regenerative healing passive
-- Movement: His dash is fast and sudden, like a jumpscare.
+- Personality: typical revenge type character
+- Attack (⭐⭐⭐⭐): his attacks are brutal, his tactics are ruthless, he uses all sorts of weapons and dirty tricks.
+- Defense (⭐⭐⭐⭐): He's reckless and hard to kill so we can give him a regenerative healing passive
+- Movement (⭐⭐⭐): His dash is fast and sudden but lacks distance.
 
 ### Kim
 
 - Personality: tactical but playful bounty hunter
-- Attack: Dumping out way too many bullets, deals the most damage 
-- Defense: fragile due to being a "glass cannon"
-- Movement: constantly running, rolling, diving, shooting, give herself slow-mo vision
+- Attack (⭐⭐⭐⭐⭐): Dumping out way too many bullets, deals the most damage 
+- Defense (⭐⭐): fragile due to being a "glass cannon", can activate slow-mo vision like Max Payne
+- Movement (⭐⭐⭐⭐): constantly running, rolling, diving, shooting.
 
 ### Jigen
 
-- Personality: calm, polite, professional exorcist,
-- Attack: his attacks are precise and controlled, he got tools like holy artifacts to deal with demons, he doesn't waste energy. 
-- Defense: Tricking enemies into fighting his clones, hiding and slowly calculating his next moves
-- Movement: His dash creates afterimages.
+- Personality: calm, polite, professional exorcist.
+- Attack (⭐⭐⭐): doesn't waste energy, precise and controlled, he got tools like holy artifacts, traps. 
+- Defense (⭐⭐⭐): Tricking enemies into fighting his clones, hiding and slowly calculating his next moves
+- Movement (⭐⭐⭐⭐⭐): His dash creates afterimages, can teleport to his thrown weapons.
 
 ## Character List
 
