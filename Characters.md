@@ -2,7 +2,7 @@
 
 - Try to keep an equal number of male and female characters
 
-## Guidelines
+## Personality Guideline
 
 A character's fighting style needs to fit their **personality**
 
@@ -27,10 +27,9 @@ A character's fighting style needs to fit their **personality**
 - Defense: Tricking enemies into fighting his clones, hiding and slowly calculating his next moves
 - Movement: His dash creates afterimages.
 
+## Character List
 
-
-
-## Trinity (main protagonists)
+### Main Protagonists
 
 | name     	| gender 	| description                                                                                                                           	|
 |----------	|--------	|---------------------------------------------------------------------------------------------------------------------------------------	|
@@ -38,7 +37,7 @@ A character's fighting style needs to fit their **personality**
 | Kim 	| female 	| 2nd protag, specialized in making magical bullets. She's a dual-wielding gunslinger, can sees through objects and shoot hiding enemies.                                        	|
 | Jigen    	| male   	| 3rd protag, weapon collector, cool glasses dude who use katana, his slashes create waves and can recharge his waves by putting his sword back inside his katana sheath, he can also teleport to his thrown weapons     	|
 
-## Skyline Club (friendly)
+### Skyline Club (friendly)
 The Skyline racing club provides assassins with custom cars and gadgets. They hate the cult because one of their important member got seriously hurt by them. They are on the move constantly to both sabotage the cult and hide from them.
 
 | name    | gender | description                                                                  |
@@ -47,7 +46,7 @@ The Skyline racing club provides assassins with custom cars and gadgets. They ha
 | Harper  | Female | car mechanic                                                                 |
 | Eleanor | Female | battle racer, she modified her cars to have all sorts of weapons to fight the cult. |
 
-## Zenith Hotel (neutral)
+### Zenith Hotel (neutral)
 It's simple, you give them money, they kill for you, they don't pick sides. Zenith Hotel is neutral sanctuary for hitmen. Hitmen are people from all background, thousands of them live in the city, they usually hangout in Zenith Hotel and enjoy all the privilege: food, safety (like in John Wick).
 
 | name           	| gender 	| description                                                                                                                                                             	|
@@ -57,7 +56,7 @@ It's simple, you give them money, they kill for you, they don't pick sides. Zeni
 | Ava (Spy)            	| female 	| a spy sent by Lawmaker to investigate the cult. She joined the cult and made her way up the ladder, secretly loves Nameless and give him hints to help him. 	|
 | Naka (Doctor)         | male          | He will do his best to save your life as long as you're a member of the hotel. |                                                                                        
 
-## Shadow Dancer Clan (neutral)
+### Shadow Dancer Clan (neutral)
 
 An all female assassin clan. Lore is work-in-progress.
 
@@ -65,7 +64,7 @@ An all female assassin clan. Lore is work-in-progress.
 
 They represent the only nice religion in the world of Cult Hunter. They help everyone but might get corrupted and turn evil if you don't play your cards right.
 
-## The Cult (main antagonists)
+### The Cult (main antagonists)
 
 The cults are hidden in the city, they lure innocent people in and do horrible things (both violent and non-violent crime). Your main enemies in the game are cult members, the 12 Apostles and all the monsters they summon. 
 
@@ -86,7 +85,7 @@ There were 12 cults in total (1 main, 11 branches). One of them got wiped out by
 
 - The Cult Members: weak minded people who got lured and controlled by the leaders to do unspeakable crimes. They got number advantage.
 
-## Other Antagonists:  
+### Other Antagonists:  
 
 - Corrupt Government Officials and Corporate: controlled by the cult, mostly do white collar crime
 - Corrupt Cops: follow orders from the Government Officials, they take advantage of small businesses in the city to extort money.
