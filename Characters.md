@@ -1,6 +1,6 @@
 I try to keep a balance number of male and female.
 
-## Trinity (Main Protagonists)
+## Trinity (main protagonists)
 
 | name     	| gender 	| description                                                                                                                           	|
 |----------	|--------	|---------------------------------------------------------------------------------------------------------------------------------------	|
@@ -35,7 +35,7 @@ An all female assassin clan. Lore is work-in-progress.
 
 They represent the only nice religion in the world of Cult Hunter. They help everyone but might get corrupted and turn evil if you don't play your cards right.
 
-## The Cult (Main Antagonists)
+## The Cult (main antagonists)
 
 The cults are hidden in the city, they lure innocent people in and do horrible things (both violent and non-violent crime). Your main enemies in the game are cult members, the 12 Apostles and all the monsters they summon. 
 
@@ -51,9 +51,12 @@ There were 12 cults in total (1 main, 11 branches). One of them got wiped out by
 	+ No.8: Selene (she can enters and manipulate dreams)
 	+ No.9: Maxwell (can create temporary breaches to other dimensions, summoning exotic creatures and objects. However, these rifts can be unpredictable and unstable)
 	+ No.10: Ella (she plays music, the notes turn into flying blades, she dances with a sharp paper fan while attacking)
-	+ No.11: Coin (absorb and redirect physical forces)
-	+ No.12: Zeke (he's a horror painter... anything he draws come into life 😱)
-  
+	+ No.11: Coin (absorb and redirect physical forces) => force players to use magic instead of physical attacks
+	+ No.12: Zeke (he's a horror painter... anything he draws come into life and attack you 😱)
+
+- The Cult Members: weak minded people who got lured and controlled by the leaders to do unspeakable crimes. They got number advantage.
+
+## Other Antagonists:  
+
 - Corrupt Government Officials and Corporate: controlled by the cult, mostly do white collar crime
 - Corrupt Cops: follow orders from the Government Officials, they take advantage of small businesses in the city to extort money.
-- The Cult Members: weak minded people who got lured and controlled by the leaders to do unspeakable crimes
