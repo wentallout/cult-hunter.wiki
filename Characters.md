@@ -1,11 +1,41 @@
-I try to keep a balance number of male and female.
+## Gender
+
+- Try to keep an equal number of male and female characters
+
+## Guidelines
+
+A character's fighting style needs to fit their **personality**
+
+### Nameless
+
+- Personality: Nameless is a revenge type character
+- Attack: his attacks are brutal, his tactics are ruthless, he uses all sorts of weapons and dirty tricks.
+- Defense: He's reckless and hard to kill so we can give him a regenerative healing passive
+- Movement: His dash is fast and sudden, like a jumpscare.
+
+### Kim
+
+- Personality: tactical but playful bounty hunter
+- Attack: Dumping out way too many bullets, deals the most damage 
+- Defense: fragile due to being a "glass cannon"
+- Movement: constantly running, rolling, diving, shooting, give herself slow-mo vision
+
+### Jigen
+
+- Personality: calm, polite, professional exorcist,
+- Attack: his attacks are precise and controlled, he got tools like holy artifacts to deal with demons, he doesn't waste energy. 
+- Defense: Tricking enemies into fighting his clones, hiding and slowly calculating his next moves
+- Movement: His dash creates afterimages.
+
+
+
 
 ## Trinity (main protagonists)
 
 | name     	| gender 	| description                                                                                                                           	|
 |----------	|--------	|---------------------------------------------------------------------------------------------------------------------------------------	|
 | Nameless 	| ?   	        | mysterious main protag, sushi chef, he's may talks a lot when players want to be charismatic, he summons all sorts of weapons out of thin art, he throws knives and chop people up.	|
-| Kimberly 	| female 	| 2nd protag, specialized in making magical bullets. She's a dual-wielding gunslinger, can sees through objects and shoot hiding enemies.                                        	|
+| Kim 	| female 	| 2nd protag, specialized in making magical bullets. She's a dual-wielding gunslinger, can sees through objects and shoot hiding enemies.                                        	|
 | Jigen    	| male   	| 3rd protag, weapon collector, cool glasses dude who use katana, his slashes create waves and can recharge his waves by putting his sword back inside his katana sheath, he can also teleport to his thrown weapons     	|
 
 ## Skyline Club (friendly)
@@ -25,7 +55,7 @@ It's simple, you give them money, they kill for you, they don't pick sides. Zeni
 | Eli (Lawmaker)   	| male   	| hotel manager, use a cane-sword, he makes all the rules for the assassins to follow, weak but extremely intelligent.                         	        |
 | Raven (Accountant) 	| female 	| sniper, cold and ruthless, love cats.                                                                                                                  	|
 | Ava (Spy)            	| female 	| a spy sent by Lawmaker to investigate the cult. She joined the cult and made her way up the ladder, secretly loves Nameless and give him hints to help him. 	|
-| Naka (Doctor)         | male          | He will do his best to save your life as long as you're a member of the hotel.                                                                                                |
+| Naka (Doctor)         | male          | He will do his best to save your life as long as you're a member of the hotel. |                                                                                        
 
 ## Shadow Dancer Clan (neutral)
 
