@@ -25,7 +25,7 @@ A character's fighting style needs to fit their **personality**
 - Personality: calm, polite, professional exorcist.
 - Attack (⭐⭐⭐): mid range, doesn't waste energy, precise and controlled, he got tools like holy artifacts, traps. 
 - Defense (⭐⭐⭐): Lifesteal, Tricking enemies into fighting his clones, hiding and slowly calculating his next moves
-- Movement (⭐⭐⭐⭐⭐): His dash creates afterimages, can teleport to his thrown weapons.
+- Movement (⭐⭐⭐⭐⭐): His dash is far, creates afterimages, can teleport to his thrown weapons.
 
 ## Character List
 
