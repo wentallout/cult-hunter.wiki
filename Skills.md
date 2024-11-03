@@ -6,7 +6,7 @@ Martial arts is a big thing in Cult Hunter.
 - It's said that you only need to know one of these 5 to destroy an army or to save your loved ones.
 - It's a set of 5 moves using different numbers of finger
 
-### 1 Finger
+### 1 Finger: Nerve Strike
 
 - Quick tap to disable opponents movement.
 - Speed: ⭐ Power: ⭐ Range: ⭐
