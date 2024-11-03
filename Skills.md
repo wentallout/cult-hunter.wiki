@@ -11,7 +11,7 @@ Martial arts is a big thing in Cult Hunter.
 - Quick tap to disable opponents movement.
 - Speed: ⭐ Power: ⭐ Range: ⭐
 
-### 2 Finger
+### 2 Finger: Void Cannon
 
 - Shoot a giant ball a death to enemy, extremely destructive but slow moving.
 - Speed: ⭐ Power: ⭐⭐⭐⭐⭐ Range: ⭐⭐⭐
@@ -21,7 +21,7 @@ Martial arts is a big thing in Cult Hunter.
 - 3 Fingers that create 3 lines of fast flying slashes to the opponent.
 - Speed: ⭐⭐⭐⭐ Power: ⭐⭐⭐⭐ Range: ⭐⭐⭐
 
-### 4 Finger
+### 4 Finger: Heaven's Blade
 
 - Make a vertical chop that disable all sorts of defense
 - Speed: ⭐⭐⭐ Power: ⭐⭐⭐⭐⭐ Range: ⭐
