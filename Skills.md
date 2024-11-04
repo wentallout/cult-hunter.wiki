@@ -13,28 +13,28 @@ Martial arts is a big thing in Cult Hunter.
 - Power: ⭐ 
 - Range: ⭐
 
-### 2 Finger: Void Cannon
+### 2 Fingers: Void Cannon
 
 - Shoot a giant ball a death to enemy, extremely destructive but slow moving.
 - Speed: ⭐ 
 - Power: ⭐⭐⭐⭐⭐ 
 - Range: ⭐⭐⭐⭐⭐
 
-### 3 Finger: Flying Talon
+### 3 Fingers: Flying Talon
 
 - 3 Fingers that create 3 lines of fast flying slashes to the opponent.
 - Speed: ⭐⭐⭐⭐ 
 - Power: ⭐⭐⭐⭐ 
 - Range: ⭐⭐⭐
 
-### 4 Finger: Heaven's Blade
+### 4 Fingers: Heaven's Blade
 
 - Make a vertical chop that disable all sorts of defense
 - Speed: ⭐⭐⭐ 
-- Power: ⭐⭐⭐⭐⭐ 
+- Power: ⭐⭐⭐⭐ 
 - Range: ⭐
 
-### 5 Finger: Metal Wind
+### 5 Fingers: Metal Wind
 
 - 5 Fingers to push multiple enemies away, purely defensive
 - Speed: ⭐⭐⭐⭐ 
@@ -43,7 +43,15 @@ Martial arts is a big thing in Cult Hunter.
 
 ## Weapon-exclusive technique
 
-### Gunblade Dance
+### Gunblade
+- Piercing Break: A precise thrust with the gunblade, timed with a gunshot to amplify the penetration. This technique is both close and ranged, as the blade thrusts forward while the shot forces impact further.
+- Mirage Strike: A feint technique where the wielder rapidly spins the gunblade, creating a "mirage" of movement. Then, they fire a shot to mask the actual swing, surprising the enemy from an unexpected angle.
+- Thunder Shot: A downward slash followed by a powerful gunshot that creates a shockwave, forcing enemies back with explosive energy.
+
+### Nun chuck
+- Claw Shadow
+- Ringed Storm Burst: A powerful downward strike where the wielder brings both ends of the nunchucks down in an arc, creating a shockwave on impact that knocks enemies back.
+
 
 
 
