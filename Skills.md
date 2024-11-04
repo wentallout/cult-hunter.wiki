@@ -41,5 +41,11 @@ Martial arts is a big thing in Cult Hunter.
 - Power: ⭐ 
 - Range: ⭐⭐⭐⭐
 
+## Weapon-exclusive technique
+
+### Gunblade Dance
+
+
+
 
 
