@@ -8,28 +8,38 @@ Martial arts is a big thing in Cult Hunter.
 
 ### 1 Finger: Nerve Strike
 
-- Quick tap to disable opponents movement.
-- Speed: ⭐ Power: ⭐ Range: ⭐
+- Quick tap to disable one of your opponent's limbs.
+- Speed: ⭐⭐⭐⭐⭐ 
+- Power: ⭐ 
+- Range: ⭐
 
 ### 2 Finger: Void Cannon
 
 - Shoot a giant ball a death to enemy, extremely destructive but slow moving.
-- Speed: ⭐ Power: ⭐⭐⭐⭐⭐ Range: ⭐⭐⭐
+- Speed: ⭐ 
+- Power: ⭐⭐⭐⭐⭐ 
+- Range: ⭐⭐⭐⭐⭐
 
 ### 3 Finger: Flying Talon
 
 - 3 Fingers that create 3 lines of fast flying slashes to the opponent.
-- Speed: ⭐⭐⭐⭐ Power: ⭐⭐⭐⭐ Range: ⭐⭐⭐
+- Speed: ⭐⭐⭐⭐ 
+- Power: ⭐⭐⭐⭐ 
+- Range: ⭐⭐⭐
 
 ### 4 Finger: Heaven's Blade
 
 - Make a vertical chop that disable all sorts of defense
-- Speed: ⭐⭐⭐ Power: ⭐⭐⭐⭐⭐ Range: ⭐
+- Speed: ⭐⭐⭐ 
+- Power: ⭐⭐⭐⭐⭐ 
+- Range: ⭐
 
 ### 5 Finger: Metal Wind
 
 - 5 Fingers to push multiple enemies away, purely defensive
-- Speed: ⭐⭐⭐⭐ Power: ⭐ Range: ⭐⭐⭐⭐
+- Speed: ⭐⭐⭐⭐ 
+- Power: ⭐ 
+- Range: ⭐⭐⭐⭐
 
 
 
