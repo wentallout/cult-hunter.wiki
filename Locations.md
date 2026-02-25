@@ -1,5 +1,0 @@
-| name          	| description                                                                                                                                                                                                     	                    |
-|---------------	|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
-| Havenbrook City 	| The city which is the main location of the game. It's peaceful outside but actually a chaotic place, people live in fear, some are being scammed by sinister corporations , some are lured into these "clubs" that turns out to be doomsday cults. 	|
-| Talon Street  	| It's a hidden part of the city protected by high magic. It's well known for its high-end weapon and clothes shop. Zenith Hotel is the main location here. |
-| Zenith Hotel    	| A safe haven for all Hitmen. Rules are strict: You cannot kill on hotel grounds. Their membership card and currency looks like a casino chip |     
